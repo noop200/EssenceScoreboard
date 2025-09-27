@@ -1,0 +1,5 @@
+name: EssenceScoreboard
+version: '1.0'
+main: at.timo.essenceScoreboard.EssenceScoreboard
+api-version: '1.21'
+authors: [ timo ]

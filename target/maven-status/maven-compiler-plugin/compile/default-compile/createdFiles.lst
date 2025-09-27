@@ -1,0 +1,9 @@
+at\timo\essenceScoreboard\scoreboards\EntryName.class
+at\timo\essenceScoreboard\tablist\TabListManager.class
+at\timo\essenceScoreboard\EssenceScoreboard.class
+at\timo\essenceScoreboard\scoreboards\ScoreboardData.class
+at\timo\essenceScoreboard\tablist\TabListManager$PrefixConfig.class
+at\timo\essenceScoreboard\utils\PREFIX.class
+at\timo\essenceScoreboard\mysql\MySQLManager.class
+at\timo\essenceScoreboard\utils\ScoreboardManager.class
+at\timo\essenceScoreboard\listeners\JoinQuit_listener.class

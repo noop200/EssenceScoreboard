@@ -1,0 +1,9 @@
+database:
+  host: "ip_adresse"
+  port: 3306
+  username: "username"
+  password: "password"
+  database-name: "database_name"
+server: none
+tablist:
+  update-interval: 2
